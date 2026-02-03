@@ -6,6 +6,9 @@ import { FooterSection } from "../src/screens/HomePage/sections/FooterSection";
 export const metadata: Metadata = {
   title: "Prime Point Consulting",
   description: "Financial consulting and debt management services",
+  icons: {
+    icon: "/navlogo.svg",
+  },
 };
 
 export default function RootLayout({

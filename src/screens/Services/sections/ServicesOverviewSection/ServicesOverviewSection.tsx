@@ -5,7 +5,7 @@ const servicesData = [
     title: "Personalized Debt Elimination & Financial Planning",
     description:
       "Many individuals and small business owners struggle with overwhelming debt, from credit cards to student loans and business expenses. Our debt elimination services provide customized financial roadmaps that outline clear, actionable steps for reducing and ultimately eliminating debt.",
-    imageUrl: "..//65c09b6809b2e0fe210b61bc-block-02-p-800-jpg-1.png",
+    imageUrl: "image2.svg",
     imagePosition: "right",
     whatWeOffer: [
       "Debt analysis and prioritization strategies",
@@ -24,7 +24,7 @@ const servicesData = [
     title: "Loan Assistance & Funding Access",
     description:
       "Finding the right loan can be overwhelming. At Prime Point Consulting, we connect clients with personal and business loan options that align with their financial goals. We work with a network of lenders to help clients secure the best rates and terms available.",
-    imageUrl: "/rectangle-525.svg",
+    imageUrl: "/img1.svg",
     imagePosition: "left",
     whatWeOffer: [
       "Guidance on selecting the right loan for individual or business needs",
@@ -42,7 +42,7 @@ const servicesData = [
     title: "Financial Success Coaching",
     description:
       "Debt freedom is just the beginning. Our financial coaching services help clients achieve their long-term financial goals—whether it's buying a home, starting a business, or preparing for retirement. We offer one-on-one coaching tailored to each client's unique situation.",
-    imageUrl: "..//65c09b6809b2e0fe210b61bc-block-02-p-800-jpg-1.png",
+    imageUrl: "image1.svg",
     imagePosition: "right",
     whatWeOffer: [
       "Personalized financial goal setting",

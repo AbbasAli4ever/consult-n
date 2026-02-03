@@ -34,7 +34,9 @@ export const HeaderSection = (): JSX.Element => {
       isScrolled ? "bg-white/70 backdrop-blur-md shadow-sm" : "bg-transparent"
     }`}>
       <div className="flex w-full max-w-[1170px] items-center justify-between px-4 md:px-6 xl:px-0 py-4 mx-auto">
-        <img className="w-[30px] h-[46px]" alt="Logo" src="/navlogo.svg" />
+        <Link href="/" className="">
+          <img className="w-[30px] h-[46px]" alt="Logo" src="/navlogo.svg" />
+        </Link>
 
         {/* Desktop Navigation */}
         <div className="hidden xl:flex items-center justify-end gap-[100px]">

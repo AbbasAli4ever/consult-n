@@ -18,7 +18,7 @@ const servicesData = [
     title: "Loan Assistance & Funding Access",
     description:
       "Finding the right loan can be overwhelming. At Prime Point Consulting, we connect clients with personal and business loan options that align with their goals. We work with a network of lenders to help clients secure the best rates and terms available.",
-    image: "/Rectangle 1 (2).svg",
+    image: "/img1.svg",
   },
 ];
 
