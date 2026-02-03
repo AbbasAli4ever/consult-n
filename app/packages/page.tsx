@@ -1,7 +1,6 @@
 import { Button } from "../../src/components/ui/button";
 import { Card, CardContent } from "../../src/components/ui/card";
 import { ComparisonChartSection } from "../../src/screens/ChooseThePackage/sections/ComparisonChartSection/ComparisonChartSection";
-import { PricingPlansSection } from "../../src/screens/ChooseThePackage/sections/PricingPlansSection";
 
 const pricingTiers = [
   {
@@ -33,15 +32,13 @@ const pricingTiers = [
 
 export default function PackagesPage() {
   return (
-    <div className="w-full max-w-[1440px] mx-auto bg-white">
-      <PricingPlansSection />
-
-      <section className="w-full py-12 px-4">
-        <h1 className="max-w-[736px] mx-auto font-times font-normal text-[#000000] text-[63px] text-center tracking-[0] leading-[64.8px] mb-16">
+    <div className="w-full max-w-[1440px] mx-auto bg-white px-4 sm:px-6 md:px-8 xl:px-0">
+      <section className="w-full mt-16 xl:mt-20 py-10 xl:py-12">
+        <h1 className="max-w-[720px] mx-auto font-times font-normal text-[#000000] text-[32px] sm:text-[46px] lg:text-[52px] xl:text-[63px] text-center tracking-[0] leading-[1.1] mb-12">
           Choose the Package, that works for your Goals
         </h1>
 
-        <div className="max-w-5xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-8 items-start">
+        <div className="max-w-5xl mx-auto grid grid-cols-1 gap-6 md:grid-cols-3 md:gap-8 items-start">
           {pricingTiers.map((tier, index) => (
             <div key={index} className="relative">
               {tier.featured && (
@@ -70,7 +67,7 @@ export default function PackagesPage() {
                       </span>
                     </div>
                     <div className="w-full flex flex-col gap-3.5">
-                      <Button className="w-full h-[55px] bg-style hover:bg-style/90 text-white [font-family:'Jost',Helvetica] font-medium text-[14.4px] tracking-[0] leading-[21.6px]">
+                      <Button className="w-full h-[48px] sm:h-[55px] bg-style hover:bg-style/90 text-white [font-family:'Jost',Helvetica] font-medium text-[14.4px] tracking-[0] leading-[21.6px]">
                         {tier.buttonText}
                       </Button>
                       <button className="opacity-50 [font-family:'Inter',Helvetica] font-normal text-black text-sm text-center tracking-[0] leading-[22px] underline">
@@ -81,9 +78,9 @@ export default function PackagesPage() {
                 </Card>
               )}
               {!tier.featured && (
-                <Card>
-                  <CardContent className="pt-11 pb-8 px-10 flex flex-col items-center">
-                    <div className="[font-family:'Jost',Helvetica] text-gray-900 font-medium text-[52px] text-center tracking-[0] leading-[62px] mb-6">
+                <Card className="border border-[#000000]/0.5 lg:border-none">
+                  <CardContent className="pt-10 lg:pt-11 pb-8 px-10 flex flex-col items-center">
+                    <div className="[font-family:'Jost',Helvetica] text-gray-900 font-medium text-[36px] sm:text-[42px] lg:text-[52px] text-center tracking-[0] leading-[48px] mb-6">
                       {tier.icon}
                     </div>
                     <div className="[font-family:'Jost',Helvetica] font-bold text-black text-[13px] text-center tracking-[1.00px] leading-[18px] mb-6">

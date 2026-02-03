@@ -61,7 +61,7 @@ const servicesData = [
 
 export const ServicesOverviewSection = (): JSX.Element => {
   return (
-    <section className="flex flex-col w-full max-w-[1170px] mx-auto items-start gap-[135px] py-12 px-4">
+    <section className="flex flex-col w-full max-w-[1170px] mx-auto items-start gap-12 py-12 px-0 sm:px-4">
       {servicesData.map((service, index) => {
         // Middle item (index 1) has different layout
         const isMiddleItem = index === 1;
@@ -70,57 +70,66 @@ export const ServicesOverviewSection = (): JSX.Element => {
           return (
             <article
               key={index}
-              className="flex flex-col items-start gap-[50px] w-full"
+              className="flex flex-col items-start gap-10 w-full"
             >
-              <div className="w-full">
-                <div
-                  className={`flex flex-col lg:flex-row w-full items-start gap-[50px] ${service.imagePosition === "left" ? "lg:flex-row-reverse" : ""}`}
-                >
-                  <div className="flex flex-col items-start gap-6 flex-1 w-full">
-                    <h2 className="font-times font-normal text-[#000000] text-4xl lg:text-[63px] tracking-[0] leading-tight lg:leading-[64.8px]">
-                      {service.title}
-                    </h2>
+              <div className="w-full flex flex-col gap-6 lg:flex-row-reverse lg:items-start lg:gap-12">
+                <div className="flex flex-col gap-6 flex-1 w-full">
+                  <h2 className="font-times font-normal text-[#000000] text-4xl lg:text-[63px] tracking-[0] leading-tight lg:leading-[64.8px]">
+                    {service.title}
+                  </h2>
 
-                    <p className="[font-family:'Plus_Jakarta_Sans',Helvetica] font-normal text-[#343434] text-lg tracking-[0] leading-[28.8px]">
-                      {service.description}
-                    </p>
+                  <p className="[font-family:'Plus_Jakarta_Sans',Helvetica] font-normal text-[#343434] text-lg tracking-[0] leading-[28.8px]">
+                    {service.description}
+                  </p>
 
-                    {/* What We Offer for middle item */}
-                    <Card className="bg-[#f8f8f8] border-0 w-full">
-                      <CardContent className="flex flex-col items-start gap-4 p-6">
-                        <h3 className="[font-family:'Jost',Helvetica] font-medium text-[#000000] text-2xl tracking-[0] leading-[26.4px]">
-                          What We Offer:
-                        </h3>
+                  {/* What We Offer for middle item */}
+                  <Card className="bg-[#f8f8f8] border-0 w-full">
+                    <CardContent className="flex flex-col items-start gap-4 p-6">
+                      <h3 className="[font-family:'Jost',Helvetica] font-medium text-[#000000] text-2xl tracking-[0] leading-[26.4px]">
+                        What We Offer:
+                      </h3>
 
-                        <ul className="opacity-70 [font-family:'Plus_Jakarta_Sans',Helvetica] font-medium text-[#000000] text-sm tracking-[0] leading-none list-disc pl-5 space-y-2">
-                          {service.whatWeOffer.map((item, idx) => (
-                            <li key={idx}>{item}</li>
-                          ))}
-                        </ul>
-                      </CardContent>
-                    </Card>
-                  </div>
+                      <ul className="opacity-70 [font-family:'Plus_Jakarta_Sans',Helvetica] font-medium text-[#000000] text-sm tracking-[0] leading-none list-disc pl-5 space-y-2">
+                        {service.whatWeOffer.map((item, idx) => (
+                          <li key={idx}>{item}</li>
+                        ))}
+                      </ul>
+                    </CardContent>
+                  </Card>
+                </div>
 
-                  {/* Who It's For inside image box for middle item */}
-                  <div className="flex-1 w-full h-[482px] bg-white rounded overflow-hidden relative">
+                <div className="flex-1 w-full">
+                  <div
+                    className={`relative w-full h-[360px] sm:h-[420px] lg:h-[482px] bg-white rounded overflow-hidden ${service.imagePosition === "left" ? "lg:-order-last" : ""}`}
+                  >
                     <div
                       className="w-full h-full rounded bg-cover bg-center"
                       style={{ backgroundImage: `url(${service.imageUrl})` }}
                     />
-
-                    {/* Who It's For overlay at bottom left */}
-                    <div className="absolute bottom-2 scale-[85%] left-0 bg-[#f8f8f8] rounded-lg flex flex-col items-start gap-4 p-6 max-w-[80%]">
-                      <h3 className="[font-family:'Jost',Helvetica] font-medium text-[#000000] text-2xl tracking-[0] leading-[26.4px]">
-                        Who It&apos;s For:
-                      </h3>
-
-                      <ul className="font-normal text-sm leading-none opacity-70 [font-family:'Plus_Jakarta_Sans',Helvetica] text-[#000000] tracking-[0] list-disc pl-5 space-y-2">
-                        {service.whoItsFor.map((item, idx) => (
-                          <li key={idx}>{item}</li>
-                        ))}
-                      </ul>
+                    <div className="flex absolute bottom-6 left-4 bg-[#f8f8f8] rounded-2xl p-5 shadow-lg max-w-[90%] sm:max-w-[80%]">
+                      <div className="flex flex-col gap-3">
+                        <h3 className="[font-family:'Jost',Helvetica] font-medium text-[#000000] text-2xl tracking-[0] leading-[26.4px]">
+                          Who It&apos;s For:
+                        </h3>
+                        <ul className="font-normal text-sm leading-none opacity-70 [font-family:'Plus_Jakarta_Sans',Helvetica] text-[#000000] tracking-[0] list-disc pl-5 space-y-2">
+                          {service.whoItsFor.map((item, idx) => (
+                            <li key={idx}>{item}</li>
+                          ))}
+                        </ul>
+                      </div>
                     </div>
                   </div>
+
+                  {/* <div className="xl:hidden mt-4 rounded-lg bg-[#f8f8f8] p-5">
+                    <h3 className="[font-family:'Jost',Helvetica] font-medium text-[#000000] text-2xl tracking-[0] leading-[26.4px]">
+                      Who It&apos;s For:
+                    </h3>
+                    <ul className="font-normal text-sm leading-none opacity-70 [font-family:'Plus_Jakarta_Sans',Helvetica] text-[#000000] tracking-[0] list-disc pl-5 space-y-2 mt-3">
+                      {service.whoItsFor.map((item, idx) => (
+                        <li key={idx}>{item}</li>
+                      ))}
+                    </ul>
+                  </div> */}
                 </div>
               </div>
             </article>
@@ -131,11 +140,11 @@ export const ServicesOverviewSection = (): JSX.Element => {
         return (
           <article
             key={index}
-            className="flex flex-col items-start gap-[50px] w-full"
+            className="flex flex-col items-start gap-10 w-full"
           >
             <div className="w-full">
               <div
-                className={`flex flex-col lg:flex-row w-full items-center gap-[50px] ${service.imagePosition === "left" ? "lg:flex-row-reverse" : ""}`}
+                className={`flex flex-col items-start gap-6 w-full ${service.imagePosition === "left" ? "lg:flex-row-reverse" : "lg:flex-row"} lg:items-center`}
               >
                 <div className="flex flex-col items-start gap-6 flex-1 w-full">
                   <h2 className="font-times font-normal text-[#000000] text-4xl lg:text-[63px] tracking-[0] leading-tight lg:leading-[64.8px]">
@@ -147,16 +156,18 @@ export const ServicesOverviewSection = (): JSX.Element => {
                   </p>
                 </div>
 
-                <div className="flex-1 w-full h-[462px] bg-white rounded overflow-hidden">
-                  <div
-                    className="w-full h-full rounded bg-cover bg-center"
-                    style={{ backgroundImage: `url(${service.imageUrl})` }}
-                  />
+                <div className="flex-1 w-full">
+                  <div className="w-full h-[280px] sm:h-[340px] lg:h-[462px] bg-white rounded overflow-hidden">
+                    <div
+                      className="w-full h-full rounded bg-cover bg-center"
+                      style={{ backgroundImage: `url(${service.imageUrl})` }}
+                    />
+                  </div>
                 </div>
               </div>
             </div>
 
-            <div className="grid grid-cols-1 lg:grid-cols-2 gap-6 w-full">
+            <div className="grid grid-cols-1 gap-6 w-full lg:grid-cols-2">
               <Card className="bg-[#f8f8f8] border-0">
                 <CardContent className="flex flex-col items-start gap-4 p-6">
                   <h3 className="[font-family:'Jost',Helvetica] font-medium text-[#000000] text-2xl tracking-[0] leading-[26.4px]">

@@ -7,12 +7,14 @@ import { ServicesOverviewSection } from "./sections/ServicesOverviewSection";
 
 export const AboutUs = (): JSX.Element => {
   return (
-    <div className="bg-white w-full max-w-[1440px] relative mx-auto">
+    <div className="bg-white w-full relative mx-auto">
       {/* <HeroSection /> */}
       <ServicesOverviewSection />
       <MissionVisionSection />
-      <FooterSection/>
+      <FooterSection />
+      <div className="px-4 lg:px-0">
       <AboutUsSection />
+      </div>
       {/* <ContactFormSection /> */}
     </div>
   );

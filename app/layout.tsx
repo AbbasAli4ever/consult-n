@@ -17,7 +17,7 @@ export default function RootLayout({
     <html lang="en">
       <head>
         <link
-          href="https://fonts.googleapis.com/css?family=Jost:500,400,600|Plus+Jakarta+Sans:400|Inter:700,400"
+          href="https://fonts.googleapis.com/css2?family=Jost:wght@100;200;300;400;500;600;700&family=Plus+Jakarta+Sans:wght@400&family=Inter:wght@400;700&display=swap"
           rel="stylesheet"
         />
       </head>

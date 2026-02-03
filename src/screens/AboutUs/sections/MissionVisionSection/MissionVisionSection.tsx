@@ -58,16 +58,19 @@ const missionVisionData = [
 
 export const MissionVisionSection = (): JSX.Element => {
   return (
-    <section className="w-full bg-[#12141D] pb-[80px] relative">
+    <section className="w-full z-0 bg-[#12141D] pb-[80px] relative px-4 sm:px-6 xl:px-0">
       {/* Top gradient blur effect */}
       <div
-        className="absolute top-20 left-1/2 -translate-x-1/2 w-full h-[200px] rounded-[1965px] opacity-20 bg-[#356AF1] blur-[107px] pointer-events-none"
+        className="absolute top-40 left-1/2 -translate-x-1/2 w-full h-[200px] rounded-[1965px] opacity-20 bg-[#356AF1] blur-[107px] pointer-events-none"
       />
 
-      <div className="w-full max-w-[1170px] mx-auto px-4 py-12 relative z-10">
+      <div className="w-full max-w-[1170px] mx-auto px-0 py-12 relative z-10">
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 items-end">
           {missionVisionData.map((item, index) => (
-            <Card key={index} className="bg-[#1a1e2d] border-none h-auto">
+            <Card
+              key={index}
+              className="bg-[#1a1e2d] border-none h-auto"
+            >
               <CardHeader>
                 <CardTitle className="[font-family:'Jost',Helvetica] font-medium text-white text-2xl tracking-[0] leading-[26.4px]">
                   {item.title}

@@ -20,9 +20,9 @@ const contactInfo = [
 
 export const ContactFormSection = (): JSX.Element => {
   return (
-    <section className="flex flex-col lg:flex-row items-start justify-center gap-[50px] w-full max-w-[1170px] mx-auto px-4 py-[130px]">
+    <section className="flex flex-col lg:flex-row items-start justify-center gap-[50px] w-full max-w-[1170px] mx-auto px-4 py-28 md:py-[130px]">
       <div className="flex flex-col items-start gap-6 flex-1">
-        <h1 className="self-stretch font-times font-normal text-[#000000] text-[63px] tracking-[0] leading-[64.8px]">
+        <h1 className="self-stretch font-times font-normal text-[#000000] text-4xl sm:text-[63px] tracking-[0] leading-none sm:leading-[64.8px]">
           Contact us
         </h1>
 
@@ -56,16 +56,16 @@ export const ContactFormSection = (): JSX.Element => {
         </p>
       </div>
 
-      <div className="flex flex-col items-start justify-center gap-6 p-[50px] flex-1 bg-[#f8f8f8] rounded-lg">
-        <div className="flex items-center gap-6 self-stretch w-full">
-          <div className="flex-1">
+      <div className="flex w-full lg:w-auto flex-col items-start justify-center gap-6 p-6 sm:p-[50px] flex-1 bg-[#f8f8f8] rounded-lg">
+        <div className="flex flex-col sm:flex-row items-center gap-6 self-stretch w-full">
+          <div className="flex-1 w-full sm:w-auto">
             <ContactInput
               placeholder="First Name"
               className="w-full rounded border border-[#cfcfcf] placeholder:text-[#444343] px-5 py-2.5 [font-family:'Jost',Helvetica] font-normal text-[#000000] text-base tracking-[-0.16px] placeholder:opacity-50"
             />
           </div>
 
-          <div className="flex-1">
+          <div className="flex-1 w-full sm:w-auto">
             <ContactInput
               placeholder="Last Name"
               className="w-full rounded border placeholder:text-[#444343] border-[#cfcfcf] px-5 py-2.5 [font-family:'Jost',Helvetica] font-normal text-[#000000] text-base tracking-[-0.16px] placeholder:opacity-50"

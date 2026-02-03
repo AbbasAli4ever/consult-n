@@ -62,6 +62,7 @@ export default {
         jost: ["Jost", "Helvetica", "sans-serif"],
         times: ["Times New Roman", "serif"],
         jakarta: ["Plus Jakarta Sans", "sans-serif"],
+        inter: ["Inter", "sans-serif"],
       },
       keyframes: {
         "accordion-down": {

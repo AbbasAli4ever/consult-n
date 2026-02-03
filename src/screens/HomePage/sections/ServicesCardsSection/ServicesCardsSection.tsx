@@ -24,12 +24,12 @@ const servicesData = [
 
 export const ServicesCardsSection = (): JSX.Element => {
   return (
-    <section className="flex flex-col w-full items-center gap-6 px-4 md:px-[135px] py-[100px] bg-[#12141d]">
+    <section className="flex flex-col w-full items-center gap-6 px-4 py-[70px] md:px-[80px] md:py-[90px] bg-[#12141d] xl:px-[135px] xl:py-[100px]">
       <h2 className="self-stretch font-times font-normal text-white text-4xl md:text-[63px] text-center tracking-[0] leading-tight md:leading-[64.8px]">
         Our Services
       </h2>
 
-      <div className="flex flex-col md:flex-row items-stretch gap-6 w-full">
+      <div className="flex flex-col md:flex-row items-stretch gap-6 w-full max-w-[1440px]">
         {servicesData.map((service, index) => (
           <Card
             key={index}

@@ -6,28 +6,28 @@ import { ContactTextarea } from "../../../../components/ui/contact-textarea";
 
 export const AboutUsSection = (): JSX.Element => {
   return (
-    <section className="flex w-full max-w-[1170px] mx-auto items-center my-[150px] gap-[50px] p-[50px] bg-[#006837] rounded-lg">
-      <div className="flex flex-col items-start gap-2 flex-1">
-        <h2 className="w-fit font-times font-normal text-white text-[63px] tracking-[0] leading-[64.8px] whitespace-nowrap">
+    <section className="flex flex-col w-full max-w-[1170px] mx-auto gap-10 my-12 rounded-lg bg-[#006837] px-6 py-8 xl:flex-row xl:items-center xl:gap-[50px] xl:p-[50px] xl:my-[150px]">
+      <div className="flex flex-col gap-2 flex-1">
+        <h2 className="font-times font-normal text-white text-[42px] sm:text-[48px] xl:text-[63px] tracking-[0] leading-[1.2]">
           Contact us
         </h2>
 
-        <p className="self-stretch [font-family:'Plus_Jakarta_Sans',Helvetica] font-normal text-white text-[16.5px] tracking-[0] leading-[27px]">
+        <p className="[font-family:'Plus_Jakarta_Sans',Helvetica] font-normal text-white text-[16px] sm:text-[16.5px] tracking-[0] leading-[26px]">
           Interested in working together? Fill out some info and we will be in
           touch shortly. We can&apos;t wait to hear from you!
         </p>
       </div>
 
-      <div className="flex flex-col w-[442px] items-start gap-6">
-        <div className="flex items-center gap-6 w-full">
+      <div className="flex flex-col gap-5 w-full xl:w-[442px]">
+        <div className="flex flex-col gap-4 w-full sm:flex-row sm:gap-4">
           <ContactInput
             placeholder="First Name"
-            className="w-[209px]"
+            className="w-full sm:w-[209px]"
           />
 
           <ContactInput
             placeholder="Last Name"
-            className="w-[209px]"
+            className="w-full sm:w-[209px]"
           />
         </div>
 
@@ -52,10 +52,10 @@ export const AboutUsSection = (): JSX.Element => {
 
         <ContactTextarea
           placeholder="Message (required)"
-          className="h-[106px] w-full"
+          className="h-[120px] w-full"
         />
 
-        <Button className="bg-white hover:bg-white/90 text-[#006837] rounded px-[120px] py-4 h-auto [font-family:'Jost',Helvetica] font-medium text-lg tracking-[-0.18px] leading-[21.6px]">
+        <Button className="bg-white hover:bg-white/90 text-[#006837] rounded px-6 py-4 h-auto [font-family:'Jost',Helvetica] font-medium text-lg tracking-[-0.18px] leading-[21.6px] xl:px-[120px]">
           Submit
           <ArrowUpRightIcon className="w-5 h-5 ml-1" />
         </Button>

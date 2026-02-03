@@ -1,13 +1,5 @@
-import { AboutUsSection } from "../../src/screens/AboutUs/sections/AboutUsSection";
-import { MissionVisionSection } from "../../src/screens/AboutUs/sections/MissionVisionSection";
-import { ServicesOverviewSection } from "../../src/screens/AboutUs/sections/ServicesOverviewSection";
+import { AboutUs } from "../../src/screens/AboutUs/AboutUs";
 
 export default function AboutPage() {
-  return (
-    <div className="bg-white w-full max-w-[1440px] relative mx-auto">
-      <ServicesOverviewSection />
-      <MissionVisionSection />
-      <AboutUsSection />
-    </div>
-  );
+  return <AboutUs />;
 }
